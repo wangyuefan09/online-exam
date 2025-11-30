@@ -1,0 +1,158 @@
+/* 在线考试系统 - 天蓝色主题 */
+
+:root {
+  /* 主色调 - 天蓝色系 */
+  --primary-color: #5dade2;
+  --primary-light: #85c1e9;
+  --primary-lighter: #aed6f1;
+  --primary-lightest: #d6eaf8;
+  --primary-dark: #3498db;
+  --primary-darker: #2980b9;
+  
+  /* 辅助色 */
+  --success-color: #52c41a;
+  --warning-color: #faad14;
+  --danger-color: #9b59b6;
+  --info-color: #5dade2;
+  
+  /* 文字颜色 */
+  --text-primary: #2c3e50;
+  --text-regular: #606266;
+  --text-secondary: #909399;
+  --text-placeholder: #c0c4cc;
+  
+  /* 背景色 */
+  --bg-color: #f5f7fa;
+  --bg-white: #ffffff;
+  
+  /* 边框色 */
+  --border-color: #dcdfe6;
+  --border-light: #e4e7ed;
+  --border-lighter: #ebeef5;
+}
+
+/* Element Plus 主题色覆盖 */
+.el-button--primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+}
+
+.el-radio__input.is-checked .el-radio__inner {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.el-radio__input.is-checked + .el-radio__label {
+  color: var(--primary-color) !important;
+}
+
+.el-checkbox__input.is-checked .el-checkbox__inner {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.el-switch.is-checked .el-switch__core {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.el-pagination.is-background .el-pager li:not(.disabled).is-active {
+  background-color: var(--primary-color) !important;
+}
+
+.el-link.el-link--primary {
+  color: var(--primary-color) !important;
+}
+
+.el-link.el-link--primary:hover {
+  color: var(--primary-dark) !important;
+}
+
+/* 表格样式优化 */
+.el-table th.el-table__cell {
+  background-color: var(--primary-lightest) !important;
+  color: var(--text-primary) !important;
+  font-weight: 600;
+}
+
+.el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell {
+  background-color: #fafbfc;
+}
+
+.el-table__body tr:hover > td {
+  background-color: var(--primary-lightest) !important;
+}
+
+/* 卡片样式优化 */
+.el-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  border: none;
+}
+
+.el-card__header {
+  background: linear-gradient(90deg, var(--primary-color) 0%, var(--primary-light) 100%);
+  color: white;
+  font-weight: 600;
+  border-bottom: none;
+}
+
+/* 输入框聚焦样式 */
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px var(--primary-color) inset !important;
+}
+
+.el-textarea__inner:focus {
+  border-color: var(--primary-color) !important;
+}
+
+.el-select .el-input.is-focus .el-input__wrapper {
+  box-shadow: 0 0 0 1px var(--primary-color) inset !important;
+}
+
+/* 标签样式 */
+.el-tag--primary {
+  background-color: var(--primary-lightest);
+  border-color: var(--primary-light);
+  color: var(--primary-darker);
+}
+
+/* 加载动画 */
+.el-loading-spinner .path {
+  stroke: var(--primary-color);
+}
+
+/* 消息提示 */
+.el-message--success .el-message__icon {
+  color: var(--success-color);
+}
+
+.el-message--info .el-message__icon {
+  color: var(--info-color);
+}
+
+/* 对话框样式 */
+.el-dialog__header {
+  background: linear-gradient(90deg, var(--primary-color) 0%, var(--primary-light) 100%);
+  padding: 20px;
+  margin: 0;
+}
+
+.el-dialog__title {
+  color: white;
+  font-weight: 600;
+}
+
+.el-dialog__headerbtn .el-dialog__close {
+  color: white;
+}
+
+.el-dialog__headerbtn:hover .el-dialog__close {
+  color: white;
+}
